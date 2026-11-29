@@ -1,10 +1,8 @@
 # New Session Guide
 
-Use this guide whenever you begin working in this project. Run commands from the repository root:
-
-```bash
-cd /Users/gp/learning-datascience/python-guide
-```
+Use this guide whenever you begin working in this project. Run commands from
+the repository root. For first-time Ubuntu setup and migration from macOS, see
+[Moving to Ubuntu](README.md#moving-to-ubuntu).
 
 ## 1. Start the virtual environment
 
@@ -55,7 +53,7 @@ Open one of the notebooks:
 In VS Code:
 
 1. Open the notebook.
-2. Select the kernel named `.venv (3.13.11)`, or select `.venv/bin/python`.
+2. Select the Python kernel associated with this project's `.venv/bin/python`.
 3. Run cells from top to bottom.
 4. Save the notebook after changes.
 
@@ -98,7 +96,7 @@ python -m pip install -r requirements.txt
 
 The notebook is likely connected to the wrong kernel.
 
-1. Select `.venv/bin/python` or `.venv (3.13.11)`.
+1. Select the kernel associated with this project's `.venv/bin/python`.
 2. Restart the kernel.
 3. Run the following in a notebook cell:
 
@@ -107,7 +105,7 @@ The notebook is likely connected to the wrong kernel.
    print(sys.executable)
    ```
 
-   The output should contain `/Users/gp/learning-datascience/python-guide/.venv/`.
+   The output should point to `.venv/bin/python` inside your repository.
 
 ### Activation is missing or `.venv` is broken
 

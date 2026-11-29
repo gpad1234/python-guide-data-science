@@ -4,11 +4,37 @@ Level: beginner · Goal: machine learning · Time: 10+ hrs/week (~16 weeks)
 
 For complete environment startup and troubleshooting steps, see [guide.md](guide.md).
 
+## Moving to Ubuntu
+
+Install Python's virtual environment support and Git:
+
+```bash
+sudo apt update
+sudo apt install python3 python3-venv git
+```
+
+Clone the repository, then create a fresh virtual environment using the setup
+steps below:
+
+```bash
+git clone https://github.com/gpad1234/python-guide-data-science.git
+cd python-guide-data-science
+```
+
+If you already have the repository on Ubuntu, change into its directory instead
+and pull the latest changes. The `.venv` directory is ignored by Git and must
+be recreated on Ubuntu; do not copy it from macOS. Separately transfer any
+local notebook changes or files that have not been committed and pushed.
+
+Installing packages requires internet access. Notebooks using
+`sns.load_dataset("titanic")` also need internet access the first time they
+download the dataset.
+
 ## Setup
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 jupyter lab
 ```
 
