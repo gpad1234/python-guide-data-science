@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Python Migration Test</title>
+    <style>
+      body { font: 16px/1.5 system-ui, sans-serif; margin: 2rem auto; max-width: 860px; padding: 0 1rem; }
+      button, select { font: inherit; padding: 0.4rem 0.7rem; }
+      pre { background: #f3f4f6; border: 1px solid #d1d5db; border-radius: 0.4rem; overflow: auto; padding: 1rem; white-space: pre-wrap; }
+      #status { font-weight: 700; }
+    </style>
+  </head>
+  <body>
+    <h1>Python Migration Test</h1>
+    <p>This page runs the project's environment checks and executes the selected notebook locally.</p>
+    <form action="{{ url_for('run_test') }}" method="post">
+      <label for="notebook">Notebook</label>
+      <select id="notebook" name="notebook">
+        {% for notebook in notebooks %}
+        <option value="{{ notebook }}" {% if notebook == "02_numpy_pandas.ipynb" %}selected{% endif %}>{{ notebook }}</option>
+        {% endfor %}
+      </select>
+      <button type="submit">Run tests</button>
+    </form>
+    <p>Status: <span id="status">Loading</span></p>
+    <p>Result log: <code id="log-file">None</code></p>
+    <pre id="output" aria-live="polite">Waiting for test status...</pre>
+    <script>
+      async function refreshStatus() {
+        const response = await fetch("{{ url_for('run_status') }}");
+        const result = await response.json();
+        document.querySelector("#status").textContent = result.status;
+        document.querySelector("#log-file").textContent = result.log_file || "None";
+        document.querySelector("#output").textContent = result.output || "No test has been run yet.";
+        if (result.status === "running") {
+          window.setTimeout(refreshStatus, 1000);
+        }
+      }
+      refreshStatus();
+    </script>
+  </body>
+</html>
