@@ -24,6 +24,30 @@ jupyter lab
 | 15-16 | Capstone project | your own | End-to-end project on a Kaggle/UCI dataset, published on GitHub |
 | After | Deep learning | PyTorch tutorials | Neural nets |
 
+### Weeks 5-8 learning plan
+
+**Week 5: Exploratory visualization**
+- Revisit `03_visualization.ipynb`.
+- Build histograms, box plots, bar charts, scatter plots, and correlation heatmaps.
+- Pair every chart with a short written interpretation.
+
+**Week 6: EDA mini-project**
+- Complete `06_eda_mini_project.ipynb`.
+- Choose a dataset from seaborn or pandas.
+- Document missing values, distributions, outliers, category counts, and relationships.
+- Finish with a 5-7 point findings report and three plots that support it.
+
+**Week 7: Descriptive statistics and probability**
+- Complete `07_descriptive_probability.ipynb`.
+- Practice mean, median, variance, standard deviation, percentiles, distributions, and correlations.
+- Explain the difference between a population and a sample.
+
+**Week 8: Statistical inference**
+- Complete `08_statistical_inference.ipynb`.
+- Practice confidence intervals and hypothesis tests.
+- Compare groups with a t-test and measure an association with correlation.
+- Do not claim causation from an observational comparison.
+
 ## Weekly rhythm (10 hrs)
 - 4 hrs: study/tutorial
 - 4 hrs: hands-on exercises

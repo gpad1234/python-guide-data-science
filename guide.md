@@ -47,6 +47,10 @@ Open one of the notebooks:
 - `02_numpy_pandas.ipynb`
 - `03_visualization.ipynb`
 - `04_first_ml_model.ipynb`
+- `05_stats_probability.ipynb`
+- `06_eda_mini_project.ipynb`
+- `07_descriptive_probability.ipynb`
+- `08_statistical_inference.ipynb`
 
 In VS Code:
 
