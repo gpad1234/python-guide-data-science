@@ -3,6 +3,8 @@
 Level: beginner · Goal: machine learning · Time: 10+ hrs/week (~16 weeks)
 
 For complete environment startup and troubleshooting steps, see [guide.md](guide.md).
+For the local notebook testing web interface and its architecture, see
+[test-guide.md](test-guide.md).
 
 ## Moving to Ubuntu
 
